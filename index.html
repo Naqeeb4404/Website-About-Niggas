@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niggas — Interactive Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="spaceCanvas"></canvas>
+    <div class="background-glow"></div>
+    <div class="ambient-grid"></div>
+    <div class="ambient-vignette"></div>
+
+    <!-- Navigation ATLAS -->
+    <nav class="site-nav">
+        <div class="logo">NIGGAS.</div>
+
+        <div class="nav-center">
+            <span class="status-dot"></span>
+            <span>SPHERICAL ARCHIVE // 17 SPECIMENS</span>
+        </div>
+
+        <div class="nav-right">
+            <span>Sedih Hanying Mug</span>
+            <span>2026</span>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-top-meta">
+                <p class="eyebrow">NIGGAS EXPLORE</p>
+                <span class="eyebrow-tag">EDITION 01 — NIGGAS ULTRON VS DOG</span>
+            </div>
+
+            <h1>
+                The <span>Niggas.</span>
+            </h1>
+
+
+            <div class="scroll-label">
+                <span class="scroll-line"></span>
+                <span>SCROLL NATE</span>
+            </div>
+
+        </section>
+
+        <!-- 3D Glass Bubble Gallery -->
+        <section class="bubble-scroll-track" id="bubbleTrack">
+            <div class="bubble-sticky-stage">
+
+                <div class="gallery-header">
+                    <div class="header-left">
+                        <span class="accent-dot"></span>
+                        <span>01 / COLLECTION — NIGGAS SPHERE</span>
+                    </div>
+                    <div class="header-center" id="rotationReadout">
+                        ROTATION 000°
+                    </div>
+                    <div class="header-right" id="activeCounter">
+                        01 / 17 — SCROLL OR CLICK LENS
+                    </div>
+                </div>
+
+                <div class="bubble-stage-body">
+
+                    <aside class="stage-side-panel left-panel">
+                        <div class="glass-chip">
+                            <span class="chip-kicker">ACTIVE SPECIMEN</span>
+                            <strong id="sideSpecimenCode">ARC-01</strong>
+                        </div>
+                        <div class="scroll-meter-box">
+                            <span class="chip-kicker">SCROLL SPIN</span>
+                            <div class="scroll-meter-track">
+                                <div class="scroll-meter-fill" id="scrollMeterFill"></div>
+                            </div>
+                            <span class="meter-percent" id="meterPercent">0%</span>
+                        </div>
+                    </aside>
+
+                    <!-- Glass Bubble Sphere -->
+                    <div class="bubble-wrapper" id="bubbleWrapper"></div>
+
+                    <aside class="stage-side-panel right-panel">
+                        <span class="chip-kicker">QUICK JUMP</span>
+                        <div class="lens-dots" id="lensDots"></div>
+                    </aside>
+
+                </div>
+
+                <div class="bubble-caption" id="bubbleCaption">
+                    <div class="caption-pill">
+                        <span class="caption-index" id="captionIndex">01</span>
+                        <span class="caption-divider">/</span>
+                        <span class="caption-total">17</span>
+                    </div>
+                    <h2 id="captionTitle">Explore</h2>
+                    <p>Scroll Nate</p>
+                </div>
+
+            </div>
+        </section>
+
+                        <!-- 3D Video Screen -->
+        <section class="video-section" id="videoSection">
+            <div class="video-copy">
+                <p class="eyebrow">LIVE FRAME</p>
+                <h2>Watch the <span>moment.</span></h2>
+                <p>Move your cursor to tilt the screen. Tap it to pause or play.</p>
+                <button type="button" class="back-top-btn" id="soundBtn">SOUND OFF</button>
+            </div>
+            <div class="video-stage">
+                <div class="video-device" id="videoDevice">
+                    <video id="storyVideo" src="story.mp4" poster="story-poster.jpg" muted loop playsinline preload="metadata"></video>
+                    <div class="video-glare"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Tilt Cards -->
+        <section class="memories" id="memories">
+            <h2 class="mem-title">Three sides<br><span>of the story.</span></h2>
+            <div class="mem-row">
+                <div class="tilt-wrap"><article class="tilt-card" data-photo="2" style="background-image:url(3.jpg)">
+                    <div class="tilt-info"><h3>Friends NIGGA</h3><p>Laughs, hangouts and memories made together.</p></div></article></div>
+                <div class="tilt-wrap"><article class="tilt-card" data-photo="15" style="background-image:url(16.jpg)">
+                    <div class="tilt-info"><h3>School NIGGA</h3><p>Where discipline, respect and being yourself were learned.</p></div></article></div>
+                <div class="tilt-wrap"><article class="tilt-card" data-photo="8" style="background-image:url(8.jpg)">
+                    <div class="tilt-info"><h3>NIGGA</h3><p>Learning something new every day.</p></div></article></div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-left">
+                <span class="logo-small">NIGGAS.</span>
+                <p>Interactive Glass Sphere Gallery</p>
+            </div>
+            <div class="footer-right">
+                <button type="button" class="back-top-btn" id="backToTopBtn">BACK TO TOP ↑</button>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Popup -->
+    <div class="overlay" id="overlay">
+
+        <div class="popup">
+
+            <button id="closePopup">✕</button>
+
+            <span id="popupIndex">NIGGAS COLLECTION • 01</span>
+
+            <div class="popup-image-box">
+                <img id="popupImage" src="1.jpg" alt="Gallery Preview">
+            </div>
+
+            <h2 id="popupTitle">Explore</h2>
+
+            <p id="popupDesc">A new perspective starts here.</p>
+
+            <div class="popup-nav-controls">
+                <button type="button" class="popup-step-btn" id="prevPhotoBtn">← PREV</button>
+                <span class="popup-counter-pill" id="popupCounterPill">01 / 17</span>
+                <button type="button" class="popup-step-btn" id="nextPhotoBtn">NEXT →</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- REAL 3D HAND CURSOR -->
+    <div class="hand-cursor" id="hand">
+        <img src="hand.png" alt="3D Human Hand">
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="Kopa.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Player -->
+    <button id="musicBtn" class="music-btn">
+
+        <span class="music-icon">♫</span>
+
+        <span id="musicText">MUSIC OFF</span>
+
+        <span class="music-bars">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+        </span>
+
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
